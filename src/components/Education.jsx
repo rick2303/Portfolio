@@ -55,8 +55,8 @@ function Education() {
                 </svg>
                 <p className="text-sm md:text-[15px] text-zinc-700 dark:text-dark-font_primary leading-snug">
                   {language === "en"
-                    ? "Degree verified by World Education Services (WES) — authenticity, accreditation and U.S. equivalency evaluated."
-                    : "Título verificado por World Education Services (WES) — autenticidad, acreditación y equivalencia en EE.UU. evaluadas."}
+                    ? "Equivalent to a U.S. bachelor's degree from a regionally accredited institution, per World Education Services (WES) evaluation."
+                    : "Equivale a un bachelor's degree de una institución acreditada en EE.UU., según la evaluación de World Education Services (WES)."}
                 </p>
               </div>
             </div>

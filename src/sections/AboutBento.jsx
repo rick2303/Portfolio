@@ -152,29 +152,23 @@ function AboutBento() {
             </p>
             <div className="space-y-5">
               <div>
-                <div className="flex items-center justify-between mb-2">
+                <div>
                   <p className="font-semibold text-light-primary dark:text-dark-font_primary">
                     {language === "en" ? "Spanish" : "Español"}
                   </p>
-                  <p className="text-xs text-zinc-400 dark:text-dark-font/70">
+                  <p className="text-sm text-zinc-500 dark:text-dark-font mt-0.5">
                     {language === "en" ? "Native" : "Nativo"}
                   </p>
                 </div>
-                <div className="w-full h-1.5 bg-light-section dark:bg-white/5 rounded-full overflow-hidden">
-                  <div className="h-full w-full rounded-full bg-light-secondary dark:bg-dark-secondary" />
-                </div>
               </div>
               <div>
-                <div className="flex items-center justify-between mb-2">
+                <div>
                   <p className="font-semibold text-light-primary dark:text-dark-font_primary">
                     {language === "en" ? "English" : "Inglés"}
                   </p>
-                  <p className="text-xs text-zinc-400 dark:text-dark-font/70">
-                    {language === "en" ? "Professional" : "Profesional"}
+                  <p className="text-sm text-zinc-500 dark:text-dark-font mt-0.5">
+                    {language === "en" ? "Professional working proficiency" : "Competencia profesional"}
                   </p>
-                </div>
-                <div className="w-full h-1.5 bg-light-section dark:bg-white/5 rounded-full overflow-hidden">
-                  <div className="h-full w-3/4 rounded-full bg-light-secondary dark:bg-dark-secondary" />
                 </div>
               </div>
             </div>

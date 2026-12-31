@@ -39,8 +39,8 @@ function ProjectsPage() {
             }
             subtitle={
               language === "en"
-                ? "Production apps, marketing sites and automation experiments — filter by type to explore."
-                : "Apps en producción, sitios de marketing y experimentos de automatización — filtra por tipo para explorar."
+                ? "Production apps, SaaS platforms and client websites. Filter by type to explore."
+                : "Apps en producción, plataformas SaaS y sitios para clientes. Filtra por tipo para explorar."
             }
           />
 

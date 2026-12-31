@@ -100,8 +100,8 @@ function Hero() {
             className="text-lg md:text-xl text-zinc-600 dark:text-dark-font leading-relaxed mb-10 max-w-2xl"
           >
             {language === "en"
-              ? "Hi, I'm Franky Interiano. Software engineer with 2.5+ years building and supporting production systems in banking and payments — from 24/7 core banking to a regulated KYC/AML account-opening platform. Strong in SQL, PL/SQL, TypeScript, C#/.NET and AWS. Bilingual EN/ES, U.S. permanent resident."
-              : "Hola, soy Franky Interiano. Ingeniero de software con 2.5+ años construyendo y soportando sistemas en producción en banca y pagos — desde core bancario 24/7 hasta una plataforma regulada de apertura de cuentas con KYC/AML. Fuerte en SQL, PL/SQL, TypeScript, C#/.NET y AWS. Bilingüe EN/ES, residente permanente en EE.UU."}
+              ? "Hi, I'm Franky Interiano. Software engineer with 2.5+ years building and supporting production systems in banking and payments — from 24/7 core banking to a regulated KYC/AML account-opening platform. Strong in SQL, PL/SQL, TypeScript, C#/.NET and AWS. Bilingual EN/ES. Authorized to work in the U.S., no sponsorship required."
+              : "Hola, soy Franky Interiano. Ingeniero de software con 2.5+ años construyendo y soportando sistemas en producción en banca y pagos — desde core bancario 24/7 hasta una plataforma regulada de apertura de cuentas con KYC/AML. Fuerte en SQL, PL/SQL, TypeScript, C#/.NET y AWS. Bilingüe EN/ES. Autorizado para trabajar en EE.UU., sin necesidad de patrocinio."}
           </Motion.p>
 
           {/* Botones */}
@@ -156,7 +156,7 @@ function Hero() {
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 md:gap-10 max-w-2xl">
               {[
                 { n: "8", plus: true, label: { en: "Apps in Production", es: "Apps en Producción" } },
-                { n: "2", label: { en: "Apps on App Store & Google Play", es: "Apps en App Store y Google Play" } },
+                { n: "3", label: { en: "Apps on App Store & Google Play", es: "Apps en App Store y Google Play" } },
                 { n: "2.5", plus: true, label: { en: "Years Experience", es: "Años de Experiencia" } },
                 { n: "10", plus: true, label: { en: "Integrations", es: "Integraciones" } },
               ].map((stat) => (
